@@ -1,6 +1,6 @@
 👋 Olá, eu sou Samuel Rodrigues
 
-## ✨ Estou em um estudo constante | Tenho entusiasmo em pesquisar e procurar soluções.
+##  Estou em um estudo constante | Tenho entusiasmo em pesquisar e procurar soluções.
 | Tenho facilidade em front end.
 
 ---
